@@ -1,0 +1,100 @@
+body{
+    background: linear-gradient(135deg, #e27005, #ff9f1c);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CARDS */
+.card{
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* NAVBAR */
+.navbar{
+    background-color: #ff9900 !important;
+}
+
+/* BOTONES */
+.btn-primary{
+    background-color: #ff7a00;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover{
+    background-color: #e66a00;
+    transform: translateY(-2px);
+}
+
+.btn-success{
+    background-color: #ff9f1c;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-success:hover{
+    background-color: #e68a00;
+    transform: translateY(-2px);
+}
+
+/* TABLAS */
+.table thead{
+    background-color: #ff7a00;
+    color: white;
+}
+
+/* TITULOS */
+h3, h4{
+    color: #ff7a00;
+    font-weight: bold;
+}
+
+/* ========================= */
+/* BOTONES GRANDES DASHBOARD */
+/* ========================= */
+
+.big-btn{
+    background: linear-gradient(45deg,#ff7b00,#ff9500);
+    color:white;
+    padding:18px;
+    border-radius:15px;
+    font-size:18px;
+    font-weight:600;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    text-decoration:none;
+    margin-bottom:15px;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.big-btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    color:white;
+}
+
+/* ========================= */
+/* ANIMACIONES DE ICONOS */
+/* ========================= */
+
+.icon-anim {
+    transition: 0.3s ease;
+}
+
+.big-btn:hover .icon-anim {
+    transform: translateX(8px) scale(1.2);
+}   
+
+/* Efecto flotante continuo */
+@keyframes floatIcon {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-4px); }
+    100% { transform: translateY(0px); }
+}
+
+.icon-float {
+    animation: floatIcon 2s ease-in-out infinite;
+}
